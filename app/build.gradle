@@ -1,0 +1,17 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+}
+
+android {
+    namespace "com.naval.autohold"
+    compileSdk 29
+
+    defaultConfig {
+        applicationId "com.naval.autohold"
+        minSdk 28
+        targetSdk 29
+        versionCode 1
+        versionName "1.0"
+    }
+}
