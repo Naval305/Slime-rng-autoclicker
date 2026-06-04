@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Auto Hold</string>
+    <string name="accessibility_desc">Holds one saved coordinate with optional reset-window taps.</string>
+</resources>
